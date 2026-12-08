@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="style.css">
+    <title>Jelek Login Tapi Baik Hati</title>
+</head>
+<body>
+
+<div class="container">
+    <h1>💛 JELEK LOGIN TAPI BAIK HATI</h1>
+    <p>Belanja Sayuran Segar dan Berkualitas!</p>
+
+    <div id="loginBox">
+        <h2>Login Member</h2>
+
+        <input type="text" id="username"
+        placeholder="Username">
+
+        <input type="password" id="password"
+        placeholder="Password">
+
+        <button class="daftar" onclick="daftar()">Daftar</button>
+        <button class="login" onclick="login()">Login</button>
+
+        <p id="pesan"></p>
+    </div>
+
+    <div id="home" style="display:none">
+
+        <h2 id="welcome"></h2>
+
+        <button class="logout" onclick="logout()">Logout</button>
+
+        <h2>🥕 Sayuran Tersedia</h2>
+
+        <div class="sayur">
+            <h3>🥬 Bayam</h3>
+            <p>Harga: Rp5.000 / ikat</p>
+            <p>Bayam segar dan kaya vitamin.</p>
+            <button onclick="beli('Bayam', 5000)">+ Beli</button>
+        </div>
+
+        <div class="sayur">
+            <h3>🥕 Wortel</h3>
+            <p>Harga: Rp8.000 / kg</p>
+            <p>Wortel segar dan baik untuk kesehatan.</p>
+            <button onclick="beli('Wortel', 8000)">+ Beli</button>
+        </div>
+
+        <div class="sayur">
+            <h3>🥦 Brokoli</h3>
+            <p>Harga: Rp12.000 / kg</p>
+            <p>Brokoli segar dan bergizi.</p>
+            <button onclick="beli('Brokoli', 12000)">+ Beli</button>
+        </div>
+
+        <div class="sayur">
+            <h3>🍅 Tomat</h3>
+            <p>Harga: Rp7.000 / kg</p>
+            <p>Tomat merah segar untuk masakan.</p>
+            <button onclick="beli('Tomat', 7000)">+ Beli</button>
+        </div>
+
+        <div class="sayur">
+            <h3>🥒 Timun</h3>
+            <p>Harga: Rp6.000 / kg</p>
+            <p>Timun segar dan cocok untuk lalapan.</p>
+            <button onclick="beli('Timun', 6000)">+ Beli</button>
+        </div>
+
+        <h2>🛒 Keranjang Belanja</h2>
+
+        <p id="keranjang"></p>
+
+        <h3 id="total">Total Belanja: Rp0</h3>
+
+        <button onclick="checkout()">💗 Pesan Sekarang</button>
+
+        <p id="hasil"></p>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
