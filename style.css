@@ -1,0 +1,115 @@
+
+body {
+    background-color: #ffe0ed;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    background-color: white;
+    width: 85%;
+    max-width: 420px;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px pink;
+}
+
+h1 {
+    color: #e75480;
+    font-size: 25px;
+}
+
+h2 {
+    color: #d94f91;
+}
+
+h3 {
+    color: #e75480;
+}
+
+p {
+    color: #8a4565;
+}
+
+input {
+    width: 85%;
+    padding: 12px;
+    margin: 8px;
+    border: 2px solid #ffb6d0;
+    border-radius: 10px;
+    outline: none;
+    box-sizing: border-box;
+}
+
+button {
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    margin: 8px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+/* Tombol Daftar warna kuning */
+.daftar {
+    background-color: #FFD700;
+    color: #663300;
+}
+
+.daftar:hover {
+    background-color: #FFC107;
+}
+
+/* Tombol Login */
+.login {
+    background-color: #ed75a8;
+}
+
+.login:hover {
+    background-color: #d94f91;
+}
+
+/* Tombol lainnya */
+.logout {
+    background-color: #ed75a8;
+}
+
+button:not(.daftar):hover {
+    opacity: 0.85;
+}
+
+/* Kotak sayuran */
+.sayur {
+    background-color: #fff0f6;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 15px;
+    border: 1px solid #ffc1d9;
+}
+
+/* Keranjang */
+#keranjang {
+    background-color: #fff0f6;
+    padding: 12px;
+    border-radius: 10px;
+}
+
+/* Total belanja */
+#total {
+    color: #d63384;
+}
+
+/* Pesan */
+#pesan {
+    color: #d63384;
+    font-weight: bold;
+}
+
+#hasil {
+    color: #d63384;
+    font-weight: bold;
+}
